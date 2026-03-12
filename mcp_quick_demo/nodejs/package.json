@@ -5,6 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
+    "server": "node src/server.js",
     "start": "node src/langchain.js",
     "dev": "node src/langchain.js",
     "dev:ai": "node src/ai-sdk.js",
@@ -12,6 +13,8 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
     "@langchain/core": "^0.3.61",
     "@langchain/openai": "^0.5.15",
     "@langchain/mcp-adapters": "^0.5.2",
